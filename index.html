@@ -1,0 +1,1161 @@
+<!DOCTYPE html><html lang="es" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz@20..48&amp;display=block" rel="stylesheet"><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior:none;overflow-x:hidden;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "outline-variant": "#c3c6ce", "on-surface-variant": "#43474d", "inverse-primary": "#b0c9e9", "surface-container-low": "#f5f3ef", "on-tertiary": "#ffffff", "surface-variant": "#e4e2de", "secondary-fixed": "#d0e4ff", "primary-fixed-dim": "#b0c9e9", "on-tertiary-container": "#748aa1", "on-secondary-fixed-variant": "#1f496f", "tertiary": "#000a16", "primary": "#000a18", "surface-tint": "#48607c", "primary-fixed": "#d1e4ff", "on-error": "#ffffff", "on-error-container": "#93000a", "secondary": "#3a6188", "surface-container-lowest": "#ffffff", "primary-container": "#05223b", "inverse-on-surface": "#f2f0ec", "tertiary-container": "#0a2235", "surface-bright": "#fbf9f5", "on-secondary-fixed": "#001d35", "on-primary-fixed-variant": "#304863", "tertiary-fixed-dim": "#b2c9e2", "on-primary-container": "#728aa8", "tertiary-fixed": "#cee5ff", "error-container": "#ffdad6", "surface": "#fbf9f5", "error": "#ba1a1a", "on-tertiary-fixed": "#041d30", "on-tertiary-fixed-variant": "#33495e", "surface-container-high": "#eae8e4", "surface-dim": "#dbdad6", "on-secondary-container": "#335b81", "outline": "#74777e", "surface-container": "#f0eeea", "on-surface": "#1b1c1a", "inverse-surface": "#30312e", "surface-container-highest": "#e4e2de", "on-background": "#1b1c1a", "on-primary-fixed": "#001d35", "secondary-container": "#acd2ff", "on-primary": "#ffffff", "background": "#fbf9f5", "on-secondary": "#ffffff", "secondary-fixed-dim": "#a3caf6" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "2rem", "gutter": "1.5rem", "margin": "4rem", "space-xs": "0.25rem", "space-md": "1rem", "space-sm": "0.5rem", "gutter-mobile": "1rem", "space-xl": "4rem", "margin-mobile": "1.25rem", "space-2xl": "6rem" }, "fontFamily": { "body-md": ["DM Sans"], "headline-lg-mobile": ["Syne"], "body-sm": ["DM Sans"], "display-hero": ["Syne"], "display-hero-mobile": ["Syne"], "headline-md-mobile": ["Syne"], "headline-sm": ["Syne"], "label-md": ["DM Sans"], "body-lg": ["DM Sans"], "headline-md": ["Syne"], "headline-lg": ["Syne"], "label-sm": ["DM Sans"] }, "fontSize": { "body-md": ["15px", { "lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400" }], "headline-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-sm": ["13px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "400" }], "display-hero": ["72px", { "lineHeight": "76px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "display-hero-mobile": ["40px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-md-mobile": ["24px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-sm": ["20px", { "lineHeight": "26px", "letterSpacing": "0", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "headline-md": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-lg": ["48px", { "lineHeight": "54px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.12em", "fontWeight": "700" }] } } } };</script>
+<style id="responsive-improvements">
+  *, *::before, *::after { box-sizing: border-box; }
+  html { width: 100%; scroll-behavior: smooth; }
+  body, main { width: 100%; max-width: 100%; }
+  img, video, iframe { max-width: 100%; }
+  body { text-rendering: optimizeLegibility; }
+  .material-symbols-outlined { font-optical-sizing: auto; }
+  button, a, select, input, textarea { touch-action: manipulation; }
+  input, select, textarea, button { font: inherit; }
+  section { min-width: 0; }
+  header > div { min-width: 0; }
+  header > div > div:first-child { min-width: 0; }
+  header > div > div:first-child > div { min-width: 0; }
+  header > div > div:first-child span { overflow-wrap: anywhere; }
+  #quick-contact-form { width: 100%; }
+  #quick-contact-form input, #quick-contact-form select { min-width: 0; }
+  @media (min-width: 640px) {
+    header > div { padding-left: 2rem; padding-right: 2rem; }
+    main > div > section { padding-left: clamp(2rem, 5vw, 5rem); padding-right: clamp(2rem, 5vw, 5rem); }
+    main > div > section:nth-of-type(2) > div:last-child,
+    main > div > section:nth-of-type(3) > div:last-child,
+    main > div > section:nth-of-type(4) > div:nth-of-type(2) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+    main > div > section:nth-of-type(2) > div:last-child > *,
+    main > div > section:nth-of-type(3) > div:last-child > *,
+    main > div > section:nth-of-type(4) > div:nth-of-type(2) > * { min-width: 0; }
+    #quick-contact-form { max-width: 48rem; margin-left: auto; margin-right: auto; }
+    footer { padding-left: clamp(2rem, 5vw, 5rem) !important; padding-right: clamp(2rem, 5vw, 5rem) !important; }
+    nav > div { max-width: 52rem; margin: 0 auto; }
+  }
+  @media (min-width: 1024px) {
+    main > div > section { padding-left: max(5rem, calc((100vw - 1200px) / 2)); padding-right: max(5rem, calc((100vw - 1200px) / 2)); }
+    main > div > section:nth-of-type(2) > div:last-child,
+    main > div > section:nth-of-type(3) > div:last-child { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+    main > div > section:nth-of-type(4) > div:nth-of-type(2) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    main > div > section:first-of-type { padding-top: 3rem; padding-bottom: 3rem; }
+    main > div > section:first-of-type > h1,
+    main > div > section:first-of-type > p,
+    main > div > section:first-of-type > a,
+    main > div > section:first-of-type > div { max-width: 70rem; margin-left: auto; margin-right: auto; }
+    footer > div { max-width: 1200px; margin: 0 auto; }
+  }
+  @media (max-width: 380px) {
+    header > div { gap: .25rem; }
+    header > div > div:first-child > div span:first-child { font-size: 12px; }
+    header select[aria-label="Seleccionar idioma"] { padding-left: .375rem; padding-right: 1rem; }
+    nav > div { padding-left: .25rem; padding-right: .25rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+  }
+</style>
+
+<style id="google-translate-layout-fix">
+  #google_translate_element { display: none !important; }
+  .goog-te-banner-frame, iframe.goog-te-banner-frame { display: none !important; }
+  body { top: 0 !important; }
+</style>
+
+<style id="section-navigation-offset">
+  main section[id] { scroll-margin-top: 5.25rem; }
+</style>
+</head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen selection:bg-secondary-container selection:text-on-secondary-fixed"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-gutter-mobile flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-xs"><button aria-label="Abrir Menú" class="w-11 h-11 flex items-center justify-center text-primary active:opacity-70 focus:outline-none" type="button"><span class="material-symbols-outlined text-[24px]">menu</span></button><div class="flex flex-col"><span class="font-headline-sm text-headline-sm tracking-tight text-primary leading-none">PISCINAS RACHID Y RAFA</span><span class="font-label-sm text-label-sm uppercase text-secondary tracking-widest leading-none mt-0.5">EN MADRID Y ALREDEDORES</span></div></div><div class="flex items-center gap-space-xs"><div class="relative flex items-center"><select aria-label="Seleccionar idioma" class="appearance-none bg-surface-container-low text-on-surface font-label-md text-label-md uppercase pl-2 pr-5 py-1.5 focus:outline-none cursor-pointer h-8 rounded-none"><option selected="" value="es">ES</option><option value="en">EN</option><option value="de">DE</option><option value="fr">FR</option><option value="ru">RU</option><option value="sv">SV</option></select><span class="material-symbols-outlined text-[14px] text-on-surface-variant pointer-events-none absolute right-1">expand_more</span></div><a aria-label="Llamar" class="w-11 h-11 flex items-center justify-center text-primary-container active:scale-95 transition-transform" href="tel:+34650487284"><span class="material-symbols-outlined text-[22px]">call</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- HERO SECTION MÓVIL -->
+<section class="flex flex-col w-full px-gutter-mobile pt-space-md pb-space-lg" id="inicio">
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Piscinas Rachid y Rafa · Sede Ajalvir, Madrid</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary uppercase font-bold tracking-tight mb-space-xs">
+      Tú imaginas tu piscina, nosotros la hacemos realidad
+    </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+      Construcción de piscinas, reformas y acabados personalizados en Madrid y alrededores.
+    </p>
+<!-- Botón CTA Táctil Ancho -->
+<a class="w-full bg-primary-container text-on-primary font-label-md text-label-md uppercase tracking-wider py-4 px-6 flex items-center justify-center gap-space-xs rounded-none active:bg-secondary transition-colors text-center font-bold" href="https://wa.me/34650487284?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20y%20un%20presupuesto%20sin%20compromiso%20para%20una%20piscina%20o%20reforma">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span class="">Solicitar presupuesto sin compromiso</span>
+</a>
+<!-- Fotografía Destacada Hero Real (Sin textos superpuestos) -->
+<div class="mt-space-md w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-vistas-embalse-480.webp 480w, assets/fotos/piscina-vistas-embalse-768.webp 768w, assets/fotos/piscina-vistas-embalse-1195.webp 1195w" sizes="(min-width: 1152px) 1120px, calc(100vw - 2rem)"><img alt="Piscina infinity con vistas panorámicas construida por Aquaestudio en Madrid" class="w-full h-auto object-contain block" width="1195" height="896" fetchpriority="high" src="assets/fotos/piscina-vistas-embalse.jpg"></picture>
+</div>
+<!-- Indicadores Métricos Clave Móvil -->
+<div class="grid grid-cols-2 gap-space-xs mt-space-md">
+<div class="bg-surface-container-low p-space-sm flex flex-col justify-center">
+<span class="font-headline-sm text-headline-sm text-primary leading-tight">100%</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Estructura Gunitada</span>
+</div>
+<div class="bg-surface-container-low p-space-sm flex flex-col justify-center">
+<span class="font-headline-sm text-headline-sm text-primary leading-tight">10 Años</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Garantía Estanqueidad</span>
+</div>
+<div class="bg-surface-container-low p-space-sm flex flex-col justify-center">
+<span class="font-headline-sm text-headline-sm text-primary leading-tight">26+ Obras</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Realizadas en Madrid</span>
+</div>
+<div class="bg-surface-container-low p-space-sm flex flex-col justify-center">
+<span class="font-headline-sm text-headline-sm text-primary leading-tight">Ajalvir</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Base Operativa y Taller</span>
+</div>
+</div>
+</section>
+<!-- SERVICIOS PRINCIPALES -->
+<section class="flex flex-col w-full bg-surface-container-low px-gutter-mobile py-space-lg" id="tecnica">
+<div class="flex flex-col mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Especialidades de Ingeniería</span>
+<h2 class="font-headline-md-mobile text-headline-md-mobile text-primary uppercase font-bold tracking-tight">
+        Servicios Especializados
+      </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+        Soluciones integrales directas desde nuestra base en el Polígono Industrial de Ajalvir.
+      </p>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- 1. Construcción -->
+<div class="bg-surface-container-lowest p-0 flex flex-col shadow-sm">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-muro-tierra-montanas-480.webp 480w, assets/fotos/piscina-muro-tierra-montanas-768.webp 768w, assets/fotos/piscina-muro-tierra-montanas-1080.webp 1080w, assets/fotos/piscina-muro-tierra-montanas-1483.webp 1483w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Construcción de piscina de hormigón gunitado en ladera" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1483" height="720" loading="lazy" decoding="async" src="assets/fotos/piscina-muro-tierra-montanas.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-semibold">Obra Nueva</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Construcción de Piscinas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Gunitado de alta presión vía húmeda, cálculo de armados de acero estructural y diseño bioclimático adaptado a la topografía de tu terreno.
+          </p>
+</div>
+</div>
+<!-- 2. Reformas -->
+<div class="bg-surface-container-lowest p-0 flex flex-col shadow-sm">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-reforma-escalera-480.webp 480w, assets/fotos/piscina-reforma-escalera-768.webp 768w, assets/fotos/piscina-reforma-escalera-1080.webp 1080w, assets/fotos/piscina-reforma-escalera-1376.webp 1376w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Reforma y rehabilitación integral de vaso de piscina" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1376" height="768" loading="lazy" decoding="async" src="assets/fotos/piscina-reforma-escalera.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-semibold">Transformación y Modernización</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Reformas y Rehabilitación</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Reparación de fisuras estructurales, impermeabilización bicomponente elástica, cambio de skimmers por desborde infinity y renovación estética total.
+          </p>
+</div>
+</div>
+<!-- 3. Revestimientos -->
+<div class="bg-surface-container-lowest p-0 flex flex-col shadow-sm">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-cuarcita-esmeralda-480.webp 480w, assets/fotos/piscina-cuarcita-esmeralda-768.webp 768w, assets/fotos/piscina-cuarcita-esmeralda-1195.webp 1195w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Piscina con revestimiento en cuarcita y gres porcelánico de gran formato" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1195" height="896" loading="lazy" decoding="async" src="assets/fotos/piscina-cuarcita-esmeralda.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-semibold">Piedra Natural y Cerámica</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Revestimientos de Alta Gama</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Cuarcitas naturales pulidas, gres porcelánico rectificado antideslizante C3, mosaico vítreo de diseño y coronaciones en travertino macizo.
+          </p>
+</div>
+</div>
+<!-- 4. Climatización y Cubiertas -->
+<div class="bg-surface-container-lowest p-0 flex flex-col shadow-sm">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-cubierta-seguridad-480.webp 480w, assets/fotos/piscina-cubierta-seguridad-768.webp 768w, assets/fotos/piscina-cubierta-seguridad-1195.webp 1195w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Instalación de cubierta de seguridad y climatización de piscina" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1195" height="896" loading="lazy" decoding="async" src="assets/fotos/piscina-cubierta-seguridad.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-semibold">Eficiencia Energética</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Climatización y Cubiertas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Persianas de lamas de policarbonato solares ocultas, bombas de calor inverter de alto rendimiento y lonas tensadas de seguridad para invernaje.
+          </p>
+</div>
+</div>
+<!-- 5. Spas y Circuitos -->
+<div class="bg-surface-container-lowest p-0 flex flex-col shadow-sm">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-hidromasaje-480.webp 480w, assets/fotos/piscina-hidromasaje-768.webp 768w, assets/fotos/piscina-hidromasaje-1080.webp 1080w, assets/fotos/piscina-hidromasaje-1365.webp 1365w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Circuito hidrotermal con cascadas y cañones cervicales de acero inoxidable" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1365" height="768" loading="lazy" decoding="async" src="assets/fotos/piscina-hidromasaje.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-semibold">Bienestar e Hidroterapia</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Spas y Circuitos Hidrotermales</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Camas de aire sumergidas, cañones cervicales de acero AISI-316, hidromasaje focalizado por zonas y nado contracorriente de alta potencia.
+          </p>
+</div>
+</div>
+<!-- 6. Paisajismo -->
+<div class="bg-surface-container-lowest p-0 flex flex-col shadow-sm">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-tarima-cascada-480.webp 480w, assets/fotos/piscina-tarima-cascada-768.webp 768w, assets/fotos/piscina-tarima-cascada-1080.webp 1080w, assets/fotos/piscina-tarima-cascada-1365.webp 1365w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Paisajismo, tarima tecnológica y cascada laminar integrada" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1365" height="768" loading="lazy" decoding="async" src="assets/fotos/piscina-tarima-cascada.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-semibold">Espacios Exteriores</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Paisajismo, Rocalla y Exteriores</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Integración de vegetación autóctona mediterránea, muros de mampostería seca de cantera, tarimas sintéticas de bajo mantenimiento y cascadas de roca.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- GALERÍA DE PROYECTOS EN MÓVIL -->
+<section class="flex flex-col w-full px-gutter-mobile py-space-lg" id="obras">
+<div class="flex flex-col mb-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Portfolio Real de Ejecución</span>
+<h2 class="font-headline-md-mobile text-headline-md-mobile text-primary uppercase font-bold tracking-tight">
+        Obras Realizadas en Madrid
+      </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+        Fotografías reales de piscinas entregadas. Calidad de terminación y solidez arquitectónica sin filtros.
+      </p>
+</div>
+<!-- Filtros Horizontales Deslizables Táctiles -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-space-sm mb-space-md -mx-gutter-mobile px-gutter-mobile select-none scrollbar-none" id="gallery-filter-bar">
+<button class="gallery-filter-btn px-4 py-2 bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider whitespace-nowrap" data-filter="all" type="button">
+        Todas
+      </button>
+<button class="gallery-filter-btn px-4 py-2 bg-surface-container text-on-surface font-label-sm text-label-sm uppercase tracking-wider whitespace-nowrap" data-filter="infinity" type="button">
+        Desbordantes
+      </button>
+<button class="gallery-filter-btn px-4 py-2 bg-surface-container text-on-surface font-label-sm text-label-sm uppercase tracking-wider whitespace-nowrap" data-filter="reformas" type="button">
+        Reformas
+      </button>
+<button class="gallery-filter-btn px-4 py-2 bg-surface-container text-on-surface font-label-sm text-label-sm uppercase tracking-wider whitespace-nowrap" data-filter="piedra" type="button">
+        Cuarcita &amp; Gres
+      </button>
+<button class="gallery-filter-btn px-4 py-2 bg-surface-container text-on-surface font-label-sm text-label-sm uppercase tracking-wider whitespace-nowrap" data-filter="spas" type="button">
+        Spas &amp; Cubiertas
+      </button>
+<button class="gallery-filter-btn px-4 py-2 bg-surface-container text-on-surface font-label-sm text-label-sm uppercase tracking-wider whitespace-nowrap" data-filter="bombas" type="button">
+        Bombas &amp; Filtración
+      </button>
+</div>
+<!-- Grid Vertical de Tarjetas de Proyecto -->
+<div class="flex flex-col gap-space-md" id="projects-container">
+<!-- Foto nueva piscina-obra-01.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas spas">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina con cubierta y césped artificial" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1600" height="778" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-01.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina con cubierta y césped artificial</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Piscina rectangular protegida con cubierta, rodeada de césped artificial y muros con detalle de piedra.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-02.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina rectangular con playa de piedra" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1600" height="778" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-02.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina rectangular con playa de piedra</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Vaso rectangular con agua cristalina y coronación amplia de piedra clara.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-03.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina integrada en patio" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1200" height="675" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-03.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina integrada en patio</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Piscina rectangular con playa pavimentada y cerramiento de madera.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-04.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina junto a terraza pavimentada" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1600" height="900" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-04.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina junto a terraza pavimentada</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Vaso de líneas rectas integrado en una terraza de piedra natural.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-05.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina estrecha de diseño minimalista" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="900" height="1600" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-05.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina estrecha de diseño minimalista</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Piscina alargada entre muros blancos, con playa amplia de piedra clara.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-06.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Vaso revestido en azul" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1200" height="451" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-06.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Vaso revestido en azul</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Piscina rectangular revestida, con escalera integrada y zona de descanso.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-07.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina elevada con tarima" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1600" height="757" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-07.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina elevada con tarima</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Piscina de diseño con borde elevado, tarima de madera y jardín de grava blanca.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-08.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina moderna con césped" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1600" height="1200" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-08.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina moderna con césped</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Piscina rectangular de acabado oscuro integrada en jardín con césped y terraza.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-09.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas spas">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina con zona de spa" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="778" height="1600" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-09.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina con zona de spa</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Vaso principal con zona anexa de aguas tranquilas y playa de piedra clara.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-10.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas spas">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina protegida con cubierta" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1600" height="1200" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-10.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina protegida con cubierta</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Cubierta de seguridad sobre el vaso, con césped artificial y cerramiento vegetal.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-11.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Inicio de obra de piscina" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1200" height="900" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-11.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Inicio de obra de piscina</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Estructura de ladrillo en fase de construcción, antes del revestimiento.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-12.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina en parcela con jardín" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1200" height="1600" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-12.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina en parcela con jardín</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Vaso de formas suaves con amplia playa de hormigón y zona verde.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-13.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas spas">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina con zona de spa en obra" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1600" height="1200" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-13.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina con zona de spa en obra</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Vaso revestido en piedra verdosa con zona anexa y playa pavimentada.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-14.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina compacta en patio" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1200" height="1600" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-14.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina compacta en patio</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Vaso rectangular revestido, integrado en patio pavimentado entre muros.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-15.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Revestimiento de mosaico verdoso" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1600" height="1200" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-15.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Revestimiento de mosaico verdoso</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Interior del vaso revestido con escalera de obra integrada.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-16.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Vaso azul con escalera integrada" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1200" height="1285" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-16.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Vaso azul con escalera integrada</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Piscina de acabado azul intenso con playa pavimentada en parcela ajardinada.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-17.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina rectangular con playa de piedra" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1600" height="1200" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-17.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina rectangular con playa de piedra</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Vaso terminado con coronación amplia y entorno ajardinado.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-18.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Piscina terminada y llena" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1600" height="1200" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-18.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina terminada y llena</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Vaso rectangular con agua turquesa y playa de piedra natural.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-19.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Vista general de piscina terminada" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1600" height="1200" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-19.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Vista general de piscina terminada</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Piscina integrada en parcela con muro de piedra y zona verde.</p>
+</div>
+</div>
+<!-- Foto nueva piscina-obra-20.jpg -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas spas">
+<div class="w-full bg-surface-container overflow-hidden">
+<img alt="Cubierta de piscina y césped" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1600" height="1200" loading="lazy" decoding="async" src="assets/fotos/nuevas/piscina-obra-20.jpg">
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Obra realizada</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Cubierta de piscina y césped</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Vista de la cubierta de seguridad con césped artificial y cerramiento de brezo.</p>
+</div>
+</div>
+<!-- Obra 1 (Última foto 2) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra spas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-tarima-cascada-480.webp 480w, assets/fotos/piscina-tarima-cascada-768.webp 768w, assets/fotos/piscina-tarima-cascada-1080.webp 1080w, assets/fotos/piscina-tarima-cascada-1365.webp 1365w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Tarima gris tecnológica, vegetación tropical y lámina desbordante" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1365" height="768" loading="lazy" decoding="async" src="assets/fotos/piscina-tarima-cascada.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Ajalvir, Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Tarima Tecnológica &amp; Cascada Laminar</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Plataforma perimetral en madera sintética atérmica gris grafito, cloración salina y vegetación tropical integrada.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Madera Sintética</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Cascada Lámina</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Salina</span>
+</div>
+</div>
+</div>
+<!-- Obra 2 (Última foto 3) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-rocalla-cactaceas-480.webp 480w, assets/fotos/piscina-rocalla-cactaceas-768.webp 768w, assets/fotos/piscina-rocalla-cactaceas-1080.webp 1080w, assets/fotos/piscina-rocalla-cactaceas-1365.webp 1365w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Terraza de rocalla y cactáceas con piscina solárium" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1365" height="768" loading="lazy" decoding="async" src="assets/fotos/piscina-rocalla-cactaceas.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">La Moraleja, Alcobendas</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Solárium Integrado &amp; Bancal de Rocalla</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Integración de jardín xerófilo con piedras volcánicas, bancal escalonado y gres antideslizante porcelánico claro.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Rocalla</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Gres C3</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Xeriscape</span>
+</div>
+</div>
+</div>
+<!-- Obra 3 (Última foto 4) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="infinity">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-vistas-embalse-480.webp 480w, assets/fotos/piscina-vistas-embalse-768.webp 768w, assets/fotos/piscina-vistas-embalse-1195.webp 1195w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Infinity pool con vista panorámica a embalse" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1195" height="896" loading="lazy" decoding="async" src="assets/fotos/piscina-vistas-embalse.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">San Martín de Valdeiglesias</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Infinity Pool con Vistas al Embalse</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Desborde finlandés en voladizo estructural sobre bancal de piedra, con canal perimetral oculto y retorno hidráulico invisible.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Borde Infinito</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Voladizo</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Gunitado 400kg</span>
+</div>
+</div>
+</div>
+<!-- Obra 4 (Última foto 5) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-solarium-marmol-480.webp 480w, assets/fotos/piscina-solarium-marmol-768.webp 768w, assets/fotos/piscina-solarium-marmol-1195.webp 1195w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Solárium de mármol blanco frente al lago" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1195" height="896" loading="lazy" decoding="async" src="assets/fotos/piscina-solarium-marmol.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Pozuelo de Alarcón</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Solárium de Mármol Blanco Puro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Coronación continua en piezas a medida de piedra natural pulida mate, iluminación LED blanca cálida de bajo consumo.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Mármol Blanco</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">LED Rasante</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Sin Juntas</span>
+</div>
+</div>
+</div>
+<!-- Obra 5 (Última foto 6) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-muro-tierra-montanas-480.webp 480w, assets/fotos/piscina-muro-tierra-montanas-768.webp 768w, assets/fotos/piscina-muro-tierra-montanas-1080.webp 1080w, assets/fotos/piscina-muro-tierra-montanas-1483.webp 1483w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Piscina moderna con muro de tierra y montañas" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1483" height="720" loading="lazy" decoding="async" src="assets/fotos/piscina-muro-tierra-montanas.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Torrelodones, Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Muro Geotécnico &amp; Estilo Rústico Moderno</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Muros de contención en adobe prensado y hormigón ciclópeo para asentamiento perfecto en ladera montañosa.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Adobe &amp; Tierra</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Muro Contención</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Sustentable</span>
+</div>
+</div>
+</div>
+<!-- Obra 6 (Foto 24) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="infinity">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-olivo-centenario-480.webp 480w, assets/fotos/piscina-olivo-centenario-768.webp 768w, assets/fotos/piscina-olivo-centenario-1080.webp 1080w, assets/fotos/piscina-olivo-centenario-1365.webp 1365w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Piscina infinity con olivo centenario" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1365" height="768" loading="lazy" decoding="async" src="assets/fotos/piscina-olivo-centenario.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Las Rozas, Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Infinity Pool con Olivo Centenario</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Vaso desbordante perimetral con preservación de arbolado singular y plataforma de descanso con fondo turquesa.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Olivo Centenario</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Infinity 360</span>
+</div>
+</div>
+</div>
+<!-- Obra 7 (Foto 22) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-mamposteria-piedra-480.webp 480w, assets/fotos/piscina-mamposteria-piedra-768.webp 768w, assets/fotos/piscina-mamposteria-piedra-1080.webp 1080w, assets/fotos/piscina-mamposteria-piedra-1489.webp 1489w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Piscina en mampostería de piedra seca" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1489" height="704" loading="lazy" decoding="async" src="assets/fotos/piscina-mamposteria-piedra.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Algete, Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina en Mampostería Seca de Cantera</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Acabado rústico artesanal de canteros madrileños con colocación a hueso de mampuestos y albardillas de piedra caliza.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Mampostería</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Artesanal</span>
+</div>
+</div>
+</div>
+<!-- Obra 8 (Foto 28) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="spas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-columna-cascada-480.webp 480w, assets/fotos/piscina-columna-cascada-768.webp 768w, assets/fotos/piscina-columna-cascada-1080.webp 1080w, assets/fotos/piscina-columna-cascada-1365.webp 1365w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Columna monolítica de piedra con cascada velo de agua" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1365" height="768" loading="lazy" decoding="async" src="assets/fotos/piscina-columna-cascada.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Boadilla del Monte</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Monolito de Piedra &amp; Cascada Integrada</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Elemento escultórico vertical de piedra natural con tobera oculta en inox que proyecta lámina de agua de bajo impacto acústico.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Escultura Hidráulica</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Piedra Maciza</span>
+</div>
+</div>
+</div>
+<!-- Obra 9 (Foto 29) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra spas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-muro-granito-negro-480.webp 480w, assets/fotos/piscina-muro-granito-negro-768.webp 768w, assets/fotos/piscina-muro-granito-negro-1080.webp 1080w, assets/fotos/piscina-muro-granito-negro-1483.webp 1483w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Muro de granito negro con cortina de agua en patio urbano" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1483" height="720" loading="lazy" decoding="async" src="assets/fotos/piscina-muro-granito-negro.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Arturo Soria, Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Muro de Granito Negro &amp; Velo Hidráulico</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Diseño minimalista para patios residenciales con caída de agua continua sobre placas de granito negro pulido.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Granito Negro</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Patio Urbano</span>
+</div>
+</div>
+</div>
+<!-- Obra 10 (Foto 27) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="spas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-iluminacion-nocturna-480.webp 480w, assets/fotos/piscina-iluminacion-nocturna-768.webp 768w, assets/fotos/piscina-iluminacion-nocturna-1195.webp 1195w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Iluminación arquitectónica subacuática nocturna" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1195" height="896" loading="lazy" decoding="async" src="assets/fotos/piscina-iluminacion-nocturna.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Ciudalcampo, Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Iluminación Subacuática Nocturna</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Proyectores LED micro-sumergidos con control domótico DMX regulable para recrear escenas nocturnas de calma y reflexión.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Domótica DMX</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Micro-LED</span>
+</div>
+</div>
+</div>
+<!-- Obra 11 (Foto 26) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-jardin-vertical-480.webp 480w, assets/fotos/piscina-jardin-vertical-768.webp 768w, assets/fotos/piscina-jardin-vertical-1080.webp 1080w, assets/fotos/piscina-jardin-vertical-1365.webp 1365w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Piscina con jardín vertical en muro de piedra volcánica" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1365" height="768" loading="lazy" decoding="async" src="assets/fotos/piscina-jardin-vertical.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Majadahonda, Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Jardín Vertical &amp; Roca Volcánica</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Sistema de riego hidropónico recirculado en panel vertical de sustrato técnico integrado al perímetro húmedo.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Jardín Vertical</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Hidroponía</span>
+</div>
+</div>
+</div>
+<!-- Obra 12 (Foto 21) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-solarium-led-480.webp 480w, assets/fotos/piscina-solarium-led-768.webp 768w, assets/fotos/piscina-solarium-led-896.webp 896w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Piscina con solárium continuo blanco y perfiles de luz LED rasante" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="896" height="1200" loading="lazy" decoding="async" src="assets/fotos/piscina-solarium-led.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">El Viso, Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Solárium Blanco Continuo &amp; Perfiles LED</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Superficie microtop de alta densidad sellada al poliuretano alifático, con perfiles luminosos integrados a ras de suelo.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Microcemento Blanco</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Luz Rasante</span>
+</div>
+</div>
+</div>
+<!-- Obra 13 (Foto 30) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra spas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-rampa-rocas-480.webp 480w, assets/fotos/piscina-rampa-rocas-768.webp 768w, assets/fotos/piscina-rampa-rocas-896.webp 896w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Piscina con rampa y cascada de rocas naturales" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="896" height="1195" loading="lazy" decoding="async" src="assets/fotos/piscina-rampa-rocas.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Guadarrama, Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Rampa de Acceso Progresivo &amp; Rocas de Montaña</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Entrada tipo playa natural con pendiente del 8% y cascada de bloques de granito seleccionados en la Sierra de Guadarrama.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Efecto Playa</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Granito Sierra</span>
+</div>
+</div>
+</div>
+<!-- Obra 14 (Foto 31) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra spas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-cuarcita-dorada-480.webp 480w, assets/fotos/piscina-cuarcita-dorada-768.webp 768w, assets/fotos/piscina-cuarcita-dorada-896.webp 896w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Cuarcita dorada y travertino con cascada empotrada" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="896" height="1200" loading="lazy" decoding="async" src="assets/fotos/piscina-cuarcita-dorada.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Santo Domingo, Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Cuarcita Dorada &amp; Travertino Romano</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Revestimiento de vaso con placas doradas iridiscentes y boquilla de acero inoxidable empotrada en muro de piedra caliza.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Cuarcita Dorada</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Travertino</span>
+</div>
+</div>
+</div>
+<!-- Obra 15 (Foto 9) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="reformas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-reforma-escalera-480.webp 480w, assets/fotos/piscina-reforma-escalera-768.webp 768w, assets/fotos/piscina-reforma-escalera-1080.webp 1080w, assets/fotos/piscina-reforma-escalera-1376.webp 1376w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Rehabilitación completa de piscina tradicional" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1376" height="768" loading="lazy" decoding="async" src="assets/fotos/piscina-reforma-escalera.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Alcalá de Henares, Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Rehabilitación de Vaso &amp; Coronación</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Saneamiento completo de hormigón deteriorado, nueva impermeabilización con malla y reposición completa de albardilla perimetral.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Reforma Integral</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Impermeabilización</span>
+</div>
+</div>
+</div>
+<!-- Obra 16 (Foto 14) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra spas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-cuarcita-esmeralda-480.webp 480w, assets/fotos/piscina-cuarcita-esmeralda-768.webp 768w, assets/fotos/piscina-cuarcita-esmeralda-1195.webp 1195w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Cuarcita esmeralda y cubierta automática motorizada" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1195" height="896" loading="lazy" decoding="async" src="assets/fotos/piscina-cuarcita-esmeralda.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Miraflores de la Sierra</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Cuarcita Esmeralda &amp; Cubierta Enrollable</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Fondo mineral en tonalidades esmeralda con persiana térmica automática empotrada en foso bajo el agua.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Cubierta Sumergida</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Cuarcita Verde</span>
+</div>
+</div>
+</div>
+<!-- Obra 17 (Foto 15) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="spas reformas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-cubierta-seguridad-480.webp 480w, assets/fotos/piscina-cubierta-seguridad-768.webp 768w, assets/fotos/piscina-cubierta-seguridad-1195.webp 1195w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Cubierta de seguridad tensada para invernaje en patio" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1195" height="896" loading="lazy" decoding="async" src="assets/fotos/piscina-cubierta-seguridad.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Daganzo de Arriba, Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Cubierta de Invernaje de Alta Resistencia</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Lona de PVC pretensado de 650g/m² con anclajes retráctiles de acero y evacuación central de aguas pluviales.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Invernaje</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Seguridad Infantil</span>
+</div>
+</div>
+</div>
+<!-- Obra 18 (Foto 18) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="spas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-hidromasaje-480.webp 480w, assets/fotos/piscina-hidromasaje-768.webp 768w, assets/fotos/piscina-hidromasaje-1080.webp 1080w, assets/fotos/piscina-hidromasaje-1365.webp 1365w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Circuito de cañones de agua y jets de hidromasaje" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1365" height="768" loading="lazy" decoding="async" src="assets/fotos/piscina-hidromasaje.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Villaviciosa de Odón</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Circuito Spa Hidrotermal con Cañones Dobles</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Bomba auxiliar de 3CV para alimentación simultánea de cañones cervicales y 8 hidromasajes de alta presión.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Hidroterapia</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Bomba 3CV</span>
+</div>
+</div>
+</div>
+<!-- Obra 19 (Foto 12) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-gres-oscuro-480.webp 480w, assets/fotos/piscina-gres-oscuro-768.webp 768w, assets/fotos/piscina-gres-oscuro-1080.webp 1080w, assets/fotos/piscina-gres-oscuro-1248.webp 1248w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Gres porcelánico oscuro con lámina de agua color turquesa" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1248" height="862" loading="lazy" decoding="async" src="assets/fotos/piscina-gres-oscuro.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Paracuellos de Jarama</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Gres Porcelánico Antracita &amp; Agua Esmeralda</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Contraste óptico moderno con piezas de 120x60cm rectificadas que producen una tonalidad azul océano profundo.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Gran Formato</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Porcelánico</span>
+</div>
+</div>
+</div>
+<!-- Obra 20 (Foto 13) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="infinity piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-escalonada-rocosa-480.webp 480w, assets/fotos/piscina-escalonada-rocosa-768.webp 768w, assets/fotos/piscina-escalonada-rocosa-1195.webp 1195w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Piscina escalonada en pendiente rocosa" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1195" height="896" loading="lazy" decoding="async" src="assets/fotos/piscina-escalonada-rocosa.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">El Escorial, Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Piscina Escalonada en Pendiente Rocosa</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Ingeniería de anclajes pasivos al lecho de roca madre con muros de contención escalonados y vaso suspendido.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Micropilotes</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Cimentación Especial</span>
+</div>
+</div>
+</div>
+<!-- Obra 21 (Foto 10) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-brasero-chill-out-480.webp 480w, assets/fotos/piscina-brasero-chill-out-768.webp 768w, assets/fotos/piscina-brasero-chill-out-896.webp 896w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Piscina rectilínea con solárium y brasero chill out de gas" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="896" height="1195" loading="lazy" decoding="async" src="assets/fotos/piscina-brasero-chill-out.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Somosaguas, Pozuelo</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Zona Chill Out Integrada &amp; Brasero de Gas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Diseño arquitectónico con solárium hundido, chimenea exterior de gas y escaleras monolíticas flotantes.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Chill Out</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Fuego &amp; Agua</span>
+</div>
+</div>
+</div>
+<!-- Obra 22 (Foto 16) -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="piedra">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-patio-pizarra-480.webp 480w, assets/fotos/piscina-patio-pizarra-768.webp 768w, assets/fotos/piscina-patio-pizarra-1195.webp 1195w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Patio de hormigón pulido continuo con muro de pizarra" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1195" height="896" loading="lazy" decoding="async" src="assets/fotos/piscina-patio-pizarra.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Moncloa - Aravaca</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Hormigón Fratasado &amp; Muro de Pizarra</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Pavimento continuo sin juntas con tratamiento antipolvo y fondo vertical revestido en tacos de pizarra natural negra.
+          </p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Hormigón Continuo</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Pizarra Negra</span>
+</div>
+</div>
+</div>
+<!-- Trabajo de bombas 01 -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="bombas reformas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/bombas-01-480.webp 480w, assets/fotos/bombas-01-768.webp 768w, assets/fotos/bombas-01-939.webp 939w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Sala Técnica de Filtración y Bombas" class="w-full h-auto max-h-[28rem] object-contain block bg-surface-container" width="939" height="1676" loading="lazy" decoding="async" src="assets/bombas-01.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Sala Técnica</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Sala Técnica de Filtración y Bombas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Instalación completa de tuberías, colector de válvulas, bombas y filtro de arena en sala técnica.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Filtración</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Bombas</span>
+</div>
+</div>
+</div>
+<!-- Trabajo de bombas 02 -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="bombas reformas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/bombas-02-480.webp 480w, assets/fotos/bombas-02-768.webp 768w, assets/fotos/bombas-02-1080.webp 1080w, assets/fotos/bombas-02-1440.webp 1440w, assets/fotos/bombas-02-1670.webp 1670w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Equipo de Filtración Compacto" class="w-full h-auto max-h-[28rem] object-contain block bg-surface-container" width="1670" height="942" loading="lazy" decoding="async" src="assets/bombas-02.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Instalación de Piscina</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Equipo de Filtración Compacto</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Conjunto compacto de bomba, filtro de arena, dosificación y automatización para un mantenimiento eficiente.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Bomba</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Filtro de arena</span>
+</div>
+</div>
+</div>
+<!-- Trabajo de bombas 03 -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="bombas reformas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/bombas-03-480.webp 480w, assets/fotos/bombas-03-768.webp 768w, assets/fotos/bombas-03-1080.webp 1080w, assets/fotos/bombas-03-1451.webp 1451w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Cuarto Técnico Exterior" class="w-full h-auto max-h-[28rem] object-contain block bg-surface-container" width="1451" height="1084" loading="lazy" decoding="async" src="assets/bombas-03.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Cuarto Técnico Exterior</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Montaje ordenado de filtro, bomba y cuadro eléctrico en cuarto técnico exterior protegido.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Bomba</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Cuadro eléctrico</span>
+</div>
+</div>
+</div>
+<!-- Trabajo de bombas 04 -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="bombas reformas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/bombas-04-480.webp 480w, assets/fotos/bombas-04-768.webp 768w, assets/fotos/bombas-04-1080.webp 1080w, assets/fotos/bombas-04-1444.webp 1444w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Sistema de Filtración Integrado" class="w-full h-auto max-h-[28rem] object-contain block bg-surface-container" width="1444" height="1089" loading="lazy" decoding="async" src="assets/bombas-04.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Sistema de Filtración Integrado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Sistema hidráulico integrado con filtro de arena, bomba y válvulas de control, preparado para un servicio fiable.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Filtración</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Hidráulica</span>
+</div>
+</div>
+</div>
+<!-- Trabajo de bombas 05 -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="bombas reformas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/bombas-05-480.webp 480w, assets/fotos/bombas-05-768.webp 768w, assets/fotos/bombas-05-1080.webp 1080w, assets/fotos/bombas-05-1440.webp 1440w, assets/fotos/bombas-05-1766.webp 1766w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Bomba y Filtro de Alto Rendimiento" class="w-full h-auto max-h-[28rem] object-contain block bg-surface-container" width="1766" height="891" loading="lazy" decoding="async" src="assets/bombas-05.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Bomba y Filtro de Alto Rendimiento</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Instalación de bomba y filtro de arena con tubería técnica organizada para facilitar el mantenimiento.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Bomba</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Alto rendimiento</span>
+</div>
+</div>
+</div>
+<!-- Trabajo de bombas 06 -->
+<div class="project-card flex flex-col bg-surface-container-low" data-category="bombas reformas">
+<div class="w-full bg-surface-container overflow-hidden">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/bombas-06-480.webp 480w, assets/fotos/bombas-06-768.webp 768w, assets/fotos/bombas-06-1080.webp 1080w, assets/fotos/bombas-06-1619.webp 1619w" sizes="(min-width: 1024px) calc((100vw - 5rem) / 3), (min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Equipos Técnicos para Piscina" class="w-full h-auto max-h-[28rem] object-contain block bg-surface-container" width="1619" height="971" loading="lazy" decoding="async" src="assets/bombas-06.jpg"></picture>
+</div>
+<div class="p-space-md flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Madrid</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase mt-1">Equipos Técnicos para Piscina</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Conjunto de equipos técnicos y bombas instalado bajo bancada, con conexiones accesibles y ordenadas.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Bombas</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 font-label-sm text-label-sm uppercase">Equipamiento</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- PROYECTOS PERSONALIZADOS (A TU MEDIDA) -->
+<section class="flex flex-col w-full bg-surface-container-high px-gutter-mobile py-space-lg" id="diseno">
+<div class="flex flex-col mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Diseño a Medida</span>
+<h2 class="font-headline-md-mobile text-headline-md-mobile text-primary uppercase font-bold tracking-tight">
+        Diseñamos y construimos espacios a tu medida
+      </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+        Cada parcela posee una orientación solar, desnivel y tipo de tierra único. Estudiamos el terreno para garantizar un diseño inalterable con el paso del tiempo.
+      </p>
+</div>
+<!-- Comparativa Visual Móvil con Imágenes Reales del Cliente (Fotos 3 y 5) -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex flex-col bg-surface-container-lowest">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-rocalla-cactaceas-480.webp 480w, assets/fotos/piscina-rocalla-cactaceas-768.webp 768w, assets/fotos/piscina-rocalla-cactaceas-1080.webp 1080w, assets/fotos/piscina-rocalla-cactaceas-1365.webp 1365w" sizes="(min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Solución en terraza con jardín xerófilo y rocalla" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1365" height="768" loading="lazy" decoding="async" src="assets/fotos/piscina-rocalla-cactaceas.jpg"></picture>
+<div class="p-space-sm">
+<span class="font-label-md text-label-md text-primary font-bold uppercase">Solución 1: Adaptación a Pendiente y Rocalla</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Bancales aterrazados que aprovechan el desnivel natural para crear plataformas de solárium.</p>
+</div>
+</div>
+<div class="flex flex-col bg-surface-container-lowest">
+<picture class="contents"><source type="image/webp" srcset="assets/fotos/piscina-solarium-marmol-480.webp 480w, assets/fotos/piscina-solarium-marmol-768.webp 768w, assets/fotos/piscina-solarium-marmol-1195.webp 1195w" sizes="(min-width: 640px) calc((100vw - 3.25rem) / 2), calc(100vw - 2rem)"><img alt="Solución minimalista con solárium continuo en mármol blanco" class="w-full h-auto sm:max-h-[30rem] object-contain block bg-surface-container" width="1195" height="896" loading="lazy" decoding="async" src="assets/fotos/piscina-solarium-marmol.jpg"></picture>
+<div class="p-space-sm">
+<span class="font-label-md text-label-md text-primary font-bold uppercase">Solución 2: Planimetría de Horizonte Limpio</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pavimento continuo de piedra atérmica para maximizar la superficie útil en parcelas llanas.</p>
+</div>
+</div>
+</div>
+<div class="mt-space-md">
+<a class="w-full bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider py-4 px-6 flex items-center justify-center gap-space-xs rounded-none active:bg-secondary transition-colors font-bold text-center" href="https://wa.me/34650487284?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20y%20un%20presupuesto%20sin%20compromiso%20para%20una%20piscina%20o%20reforma">
+<span class="material-symbols-outlined text-[20px]">architecture</span>
+<span class="">Consultar viabilidad de mi parcela</span>
+</a>
+</div>
+</section>
+<!-- UBICACIÓN Y COBERTURA -->
+<section class="flex flex-col w-full px-gutter-mobile py-space-lg" id="ajalvir">
+<div class="flex flex-col mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Proximidad &amp; Logística</span>
+<h2 class="font-headline-md-mobile text-headline-md-mobile text-primary uppercase font-bold tracking-tight">
+        Sede Central &amp; Cobertura
+      </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Rellena estos datos breves y el equipo de Piscinas Rachid y Rafa se pondrá en contacto contigo.</p>
+</div>
+<!-- Tarjeta Sede Ajalvir -->
+<div class="bg-surface-container-low p-space-md flex flex-col mb-space-md"><div class="flex flex-col gap-space-sm"><!-- Insignia Verificada Google Business --><div class="flex flex-col bg-surface-container-lowest p-space-sm shadow-sm border border-outline-variant/30 gap-1"><div class="flex items-center justify-between gap-space-xs"><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[#25D366] text-[20px]">verified</span><span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Ficha Verificada en Google Business</span></div><span class="bg-surface-container px-2 py-0.5 font-label-sm text-label-sm text-secondary font-bold">4.9 ★★★★★</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">4.9 ★★★★★ (Excelentes opiniones de clientes verificados en Madrid)</p><a href="https://maps.google.com/?q=Poligono+Industrial+de+Ajalvir+Madrid" target="_blank" rel="noopener noreferrer" class="mt-1 flex items-center justify-center gap-1 bg-primary text-on-primary py-2 px-3 font-label-sm text-label-sm uppercase font-bold active:bg-secondary transition-colors text-center"><span class="material-symbols-outlined text-[16px]">near_me</span>Ver ubicación y cómo llegar en Google Maps</a></div><!-- Información NAP Oficial --><div class="flex items-start gap-space-sm"><span class="material-symbols-outlined text-secondary text-[28px] mt-0.5">business</span><div class="flex flex-col w-full"><span class="font-headline-sm text-headline-sm text-primary uppercase">Piscinas Rachid y Rafa</span><span class="font-label-sm text-label-sm text-secondary uppercase font-semibold mt-0.5">Categoría: Contratista y constructor de piscinas de obra y reformas</span><!-- Dirección Física Oficial --><div class="flex items-start gap-1 mt-2"><span class="material-symbols-outlined text-secondary text-[18px]">pin_drop</span><div class="flex flex-col"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-bold">Dirección verificable:</span><p class="font-body-sm text-body-sm text-on-surface-variant">Polígono Industrial de Ajalvir, Calle Principal s/n, 28864 Ajalvir (Madrid), España</p></div></div><!-- Horario Comercial --><div class="flex items-start gap-1 mt-1.5"><span class="material-symbols-outlined text-secondary text-[18px]">schedule</span><div class="flex flex-col w-full"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-bold">Horario de trabajo y atención:</span><div class="flex flex-col gap-0.5 mt-0.5 text-body-sm font-body-sm text-on-surface-variant"><div class="flex justify-between items-center"><span class="font-medium">Lunes a Viernes:</span><span class="">08:00 - 14:00 · 15:00 - 18:00</span></div><div class="flex justify-between items-center"><span class="font-medium">Sábados:</span><span class="">15:00 - 18:00</span></div><div class="flex justify-between items-center"><span class="font-medium">Domingos:</span><span class="text-outline font-semibold">Cerrado (descanso técnico)</span></div></div></div></div><!-- Service Area --><div class="flex items-start gap-1 mt-1.5"><span class="material-symbols-outlined text-secondary text-[18px]">map</span><div class="flex flex-col"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-bold">Zonas de servicio oficiales:</span><p class="font-body-sm text-body-sm text-on-surface-variant">Madrid Capital, Corredor del Henares, Sierra Norte, Pozuelo, Majadahonda, Las Rozas y toda la Comunidad de Madrid y alrededores</p></div></div><!-- Teléfonos de contacto --><div class="flex flex-col gap-1 mt-space-sm"><p class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Atención directa a obras y citas técnicas:</p><div class="flex flex-wrap items-center gap-space-xs"><a href="tel:+34650487284" class="flex items-center gap-1 bg-surface-container-lowest px-3 py-2 font-label-md text-label-md text-primary font-bold shadow-sm active:scale-95 transition-transform"><span class="material-symbols-outlined text-[18px] text-secondary">call</span>650 48 72 84</a><a href="tel:+34659603839" class="flex items-center gap-1 bg-surface-container-lowest px-3 py-2 font-label-md text-label-md text-primary font-bold shadow-sm active:scale-95 transition-transform"><span class="material-symbols-outlined text-[18px] text-secondary">call</span>659 603 839</a><a href="tel:+34690752036" class="flex items-center gap-1 bg-surface-container-lowest px-3 py-2 font-label-md text-label-md text-primary font-bold shadow-sm active:scale-95 transition-transform"><span class="material-symbols-outlined text-[18px] text-secondary">call</span>690 752 036</a></div></div><!-- Correos electrónicos --><div class="flex flex-col gap-1 mt-space-sm"><p class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Correos electrónicos:</p><div class="flex flex-col gap-1"><a href="mailto:reformaspiscinasrachidrafa@hotmail.com" class="flex items-center gap-1 bg-surface-container-lowest px-3 py-2 font-label-md text-label-md text-primary font-bold shadow-sm active:scale-95 transition-transform break-all"><span class="material-symbols-outlined text-[18px] text-secondary">mail</span>reformaspiscinasrachidrafa@hotmail.com</a><a href="mailto:rachidserehani2014@gmail.com" class="flex items-center gap-1 bg-surface-container-lowest px-3 py-2 font-label-md text-label-md text-primary font-bold shadow-sm active:scale-95 transition-transform break-all"><span class="material-symbols-outlined text-[18px] text-secondary">mail</span>rachidserehani2014@gmail.com</a></div></div></div></div><!-- Tarjeta Representativa con Data-location e Imagen --><div class="mt-space-sm w-full h-44 bg-surface-container flex items-center justify-center relative overflow-hidden" data-location="Poligono Industrial de Ajalvir, Calle Principal s/n, 28864 Ajalvir, Madrid" style="background-image: url('assets/fotos/mapa-ajalvir.webp'); background-size: max(100%, 512px) auto; background-position: center; background-repeat: no-repeat"><div class="absolute inset-0 flex items-center justify-center p-space-sm"><div class="bg-surface p-space-sm flex items-center gap-space-xs shadow-md"><span class="material-symbols-outlined text-primary text-[20px]">pin_drop</span><span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">PISCINAS RACHID Y RAFA · Sede Ajalvir</span></div></div></div></div></div>
+<!-- Municipios y Áreas de Cobertura en Madrid -->
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant mb-space-xs font-semibold">Municipios de Actuación Preferente:</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="bg-surface-container px-2.5 py-1 font-label-sm text-label-sm text-on-surface uppercase font-medium">Ajalvir</span>
+<span class="bg-surface-container px-2.5 py-1 font-label-sm text-label-sm text-on-surface uppercase font-medium">La Moraleja</span>
+<span class="bg-surface-container px-2.5 py-1 font-label-sm text-label-sm text-on-surface uppercase font-medium">Pozuelo de Alarcón</span>
+<span class="bg-surface-container px-2.5 py-1 font-label-sm text-label-sm text-on-surface uppercase font-medium">Las Rozas</span>
+<span class="bg-surface-container px-2.5 py-1 font-label-sm text-label-sm text-on-surface uppercase font-medium">Majadahonda</span>
+<span class="bg-surface-container px-2.5 py-1 font-label-sm text-label-sm text-on-surface uppercase font-medium">Boadilla del Monte</span>
+<span class="bg-surface-container px-2.5 py-1 font-label-sm text-label-sm text-on-surface uppercase font-medium">Algete</span>
+<span class="bg-surface-container px-2.5 py-1 font-label-sm text-label-sm text-on-surface uppercase font-medium">Alcalá de Henares</span>
+<span class="bg-surface-container px-2.5 py-1 font-label-sm text-label-sm text-on-surface uppercase font-medium">Paracuellos</span>
+<span class="bg-surface-container px-2.5 py-1 font-label-sm text-label-sm text-on-surface uppercase font-medium">Daganzo</span>
+<span class="bg-surface-container px-2.5 py-1 font-label-sm text-label-sm text-on-surface uppercase font-medium">Ciudalcampo</span>
+<span class="bg-surface-container px-2.5 py-1 font-label-sm text-label-sm text-on-surface uppercase font-medium">Madrid Capital</span>
+</div>
+</div>
+</section>
+<!-- FORMULARIO MÓVIL DE CONTACTO RÁPIDO -->
+<section class="flex flex-col w-full bg-surface-container-low px-gutter-mobile py-space-lg" id="presupuesto">
+<div class="flex flex-col mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Respuesta en 24 Horas</span>
+<h2 class="font-headline-md-mobile text-headline-md-mobile text-primary uppercase font-bold tracking-tight">
+        Solicita Estudio Técnico
+      </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+        Rellena estos datos breves y un ingeniero de Aquaestudio se pondrá en contacto contigo.
+      </p>
+</div>
+<form class="flex flex-col gap-space-sm bg-surface-container-lowest p-space-md shadow-sm" id="quick-contact-form">
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold mb-1" for="contact-name">Nombre Completo *</label>
+<input class="w-full bg-surface-container-low text-on-surface px-3 py-3 font-body-md text-body-md rounded-none focus:outline-none focus:bg-surface-bright" id="contact-name" placeholder="Ej. Ignacio Fernández" required="" type="text">
+</div>
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold mb-1" for="contact-phone">Teléfono Móvil *</label>
+<input class="w-full bg-surface-container-low text-on-surface px-3 py-3 font-body-md text-body-md rounded-none focus:outline-none focus:bg-surface-bright" id="contact-phone" placeholder="Ej. 650 48 72 84" required="" type="tel">
+</div>
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold mb-1" for="contact-location">Municipio de la Obra *</label>
+<input class="w-full bg-surface-container-low text-on-surface px-3 py-3 font-body-md text-body-md rounded-none focus:outline-none focus:bg-surface-bright" id="contact-location" placeholder="Ej. Pozuelo de Alarcón / Ajalvir" required="" type="text">
+</div>
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold mb-1" for="contact-type">Tipo de Actuación *</label>
+<select class="w-full bg-surface-container-low text-on-surface px-3 py-3 font-body-md text-body-md rounded-none focus:outline-none focus:bg-surface-bright" id="contact-type">
+<option value="nueva">Construcción Piscina Nueva de Hormigón</option>
+<option value="reforma">Reforma o Reparación Integral</option>
+<option value="infinity">Piscina Desbordante / Infinity</option>
+<option value="climatizacion">Climatización o Cubierta Automática</option>
+<option value="spa">Spa / Circuito Hidrotermal</option>
+</select>
+</div>
+<button class="w-full mt-space-sm bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider py-4 px-6 flex items-center justify-center gap-space-xs rounded-none active:bg-secondary transition-colors font-bold" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span class="">Enviar Solicitud de Presupuesto</span>
+</button>
+<p class="font-label-sm text-label-sm text-outline text-center mt-1">
+        Tus datos sólo serán empleados para remitir el estudio técnico solicitado.
+      </p>
+</form>
+</section>
+<!-- BOTÓN FLOTANTE WHATSAPP CIRCULAR (SIN TEXTO LATERAL) -->
+
+</div>
+<div id="google_translate_element" aria-hidden="true"></div>
+<script id="language-navigation">
+  (function () {
+    const selector = document.querySelector('select[aria-label="Seleccionar idioma"]');
+    if (!selector) return;
+
+    let pendingLanguage = '';
+    let widgetRequested = false;
+    let widgetInitialized = false;
+    let attempts = 0;
+    let retryTimer;
+
+    function applyLanguage() {
+      const googleSelector = document.querySelector('.goog-te-combo');
+      if (!googleSelector) {
+        if (++attempts < 40) retryTimer = window.setTimeout(applyLanguage, 150);
+        else window.alert('No se ha podido iniciar la traducción. La página sigue disponible en español.');
+        return;
+      }
+      googleSelector.value = pendingLanguage;
+      googleSelector.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+
+    window.googleTranslateElementInit = function () {
+      if (!window.google || !window.google.translate) return;
+      if (!widgetInitialized) {
+        new window.google.translate.TranslateElement({
+          pageLanguage: 'es',
+          includedLanguages: 'en,de,fr,ru,sv',
+          autoDisplay: false
+        }, 'google_translate_element');
+        widgetInitialized = true;
+      }
+      attempts = 0;
+      window.setTimeout(applyLanguage, 250);
+    };
+
+    selector.addEventListener('change', function () {
+      const language = this.value;
+      if (language === 'es') {
+        // La traducción de Google se guarda en esta cookie; borrarla restaura el original.
+        document.cookie = 'googtrans=; Max-Age=0; path=/';
+        document.cookie = 'googtrans=; Max-Age=0; path=/; domain=' + window.location.hostname;
+        window.location.reload();
+        return;
+      }
+      if (!['en', 'de', 'fr', 'ru', 'sv'].includes(language)) return;
+
+      pendingLanguage = language;
+      attempts = 0;
+      window.clearTimeout(retryTimer);
+      if (widgetInitialized) {
+        applyLanguage();
+        return;
+      }
+      if (window.google && window.google.translate) {
+        window.googleTranslateElementInit();
+        return;
+      }
+      if (widgetRequested) return;
+      widgetRequested = true;
+      const script = document.createElement('script');
+      script.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+      script.async = true;
+      script.onerror = function () {
+        widgetRequested = false;
+        window.alert('No se pudo conectar con el servicio de traducción. La página permanece en este dominio.');
+      };
+      document.head.appendChild(script);
+    });
+  })();
+</script>
+<script>
+  (function() {
+    // Interacción de filtrado de galería de proyectos en móvil
+    const filterButtons = document.querySelectorAll('.gallery-filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const targetFilter = btn.getAttribute('data-filter');
+
+        // Actualizar estados visuales de los botones
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('bg-surface-container', 'text-on-surface');
+        });
+        btn.classList.add('bg-primary', 'text-on-primary');
+        btn.classList.remove('bg-surface-container', 'text-on-surface');
+
+        // Filtrar tarjetas
+        projectCards.forEach(card => {
+          const categories = card.getAttribute('data-category') || '';
+          if (targetFilter === 'all' || categories.includes(targetFilter)) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Envío del formulario hacia WhatsApp directo
+    const form = document.getElementById('quick-contact-form');
+    if (form) {
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('contact-name').value.trim();
+        const phone = document.getElementById('contact-phone').value.trim();
+        const location = document.getElementById('contact-location').value.trim();
+        const typeSelect = document.getElementById('contact-type');
+        const typeText = typeSelect.options[typeSelect.selectedIndex].text;
+
+        const message = encodeURIComponent(
+          'Solicitud de Presupuesto Aquaestudio:\n' +
+          '• Nombre: ' + name + '\n' +
+          '• Teléfono: ' + phone + '\n' +
+          '• Municipio: ' + location + '\n' +
+          '• Obra: ' + typeText
+        );
+
+        window.open('https://wa.me/34650487284?text=' + message, '_blank');
+      });
+    }
+  })();
+</script><footer class="mt-space-xl bg-surface-container-low px-gutter-mobile pt-space-lg pb-space-lg text-on-surface-variant"><div class="flex flex-col gap-space-md"><div class="flex flex-col gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary uppercase">PISCINAS RACHID Y RAFA</span><p class="font-body-sm text-body-sm text-on-surface-variant">Ingeniería, Construcción y Reformas Integrales de Piscinas de Lujo.</p><p class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Sede Técnica: Polígono Industrial de Ajalvir, Madrid</p><div class="flex flex-col gap-1"><div class="flex flex-wrap items-center gap-space-xs font-label-md text-label-md text-primary font-bold"><span class="material-symbols-outlined text-[18px] text-secondary">call</span><a href="tel:+34650487284" class="hover:text-secondary underline">650 48 72 84</a><span class="text-outline-variant">·</span><a href="tel:+34659603839" class="hover:text-secondary underline">659 603 839</a><span class="text-outline-variant">·</span><a href="tel:+34690752036" class="hover:text-secondary underline">690 752 036</a></div><div class="flex flex-col gap-0.5 font-label-sm text-label-sm text-primary font-medium"><a href="mailto:reformaspiscinasrachidrafa@hotmail.com" class="flex items-center gap-1 hover:text-secondary"><span class="material-symbols-outlined text-[16px] text-secondary">mail</span>reformaspiscinasrachidrafa@hotmail.com</a><a href="mailto:rachidserehani2014@gmail.com" class="flex items-center gap-1 hover:text-secondary"><span class="material-symbols-outlined text-[16px] text-secondary">mail</span>rachidserehani2014@gmail.com</a></div></div></div><div class="flex flex-wrap gap-x-space-md gap-y-space-xs font-label-md text-label-md text-on-surface uppercase"><a class="hover:text-secondary" data-path="portfolio" href="#obras">Proyectos</a><a class="hover:text-secondary" data-path="technical-specifications" href="#tecnica">Materiales</a><a class="hover:text-secondary" data-path="quote-calculator" href="#presupuesto">Presupuesto</a><a class="hover:text-secondary" data-path="contact-headquarters" href="https://www.google.com/maps/search/?api=1&query=Poligono+Industrial+de+Ajalvir+Madrid" target="_blank" rel="noopener noreferrer">Ajalvir</a></div><p class="font-label-sm text-label-sm text-outline pt-space-xs">© PISCINAS RACHID Y RAFA · en Madrid y alrededores · Pol. Ind. Ajalvir · Aviso Legal · Privacidad</p></div></footer></main><a aria-label="WhatsApp" class="fixed bottom-24 right-4 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-lg active:scale-95 transition-transform" href="https://wa.me/34650487284?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20y%20un%20presupuesto%20sin%20compromiso%20para%20una%20piscina%20o%20reforma" rel="noopener noreferrer" target="_blank"><svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg></a><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-16 px-gutter-mobile"><a aria-current="page" class="flex flex-col items-center justify-center gap-1 w-14 h-14 transition-colors text-primary font-bold" data-path="home-showcase" href="#inicio"><span class="material-symbols-outlined text-[20px]">water_lux</span><span class="font-label-sm text-label-sm uppercase tracking-wider">Inicio</span></a><a class="flex flex-col items-center justify-center gap-1 w-14 h-14 text-on-surface-variant transition-colors" data-path="portfolio" href="#obras"><span class="material-symbols-outlined text-[20px]">pool</span><span class="font-label-sm text-label-sm uppercase tracking-wider">Obras</span></a><a class="flex flex-col items-center justify-center gap-1 w-14 h-14 text-on-surface-variant transition-colors" data-path="technical-specifications" href="#tecnica"><span class="material-symbols-outlined text-[20px]">architecture</span><span class="font-label-sm text-label-sm uppercase tracking-wider">Técnica</span></a><a class="flex flex-col items-center justify-center gap-1 w-14 h-14 text-on-surface-variant transition-colors" data-path="quote-calculator" href="#presupuesto"><span class="material-symbols-outlined text-[20px]">calculate</span><span class="font-label-sm text-label-sm uppercase tracking-wider">Presupuesto</span></a><a class="flex flex-col items-center justify-center gap-1 w-14 h-14 text-on-surface-variant transition-colors" data-path="contact-headquarters" href="https://www.google.com/maps/search/?api=1&query=Poligono+Industrial+de+Ajalvir+Madrid" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined text-[20px]">location_on</span><span class="font-label-sm text-label-sm uppercase tracking-wider">Ajalvir</span></a></div></nav>
+
+</body></html><script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="fb2d719b-6deb-4bc7-9fa7-78722d6ab7ff" data-app-host="app.netlify.com" data-account-tier="free"></script>
